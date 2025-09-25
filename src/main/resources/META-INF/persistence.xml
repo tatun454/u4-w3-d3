@@ -1,0 +1,19 @@
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             version="3.0">
+    <persistence-unit name="jason-unit">
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+        <class>Jason.Persona</class>
+        <class>Jason.Evento</class>
+        <class>Jason.Location</class>
+        <class>Jason.Partecipazione</class>
+        <properties>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/gestioeeventi"/>
+            <property name="jakarta.persistence.jdbc.user" value="postgre"/>
+            <property name="jakarta.persistence.jdbc.password" value="1234"/>
+            <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>
+            <property name="hibernate.show_sql" value="true"/>
+        </properties>
+    </persistence-unit>
+</persistence>
